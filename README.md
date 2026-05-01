@@ -5,7 +5,7 @@
 💬 Ask me about C, C++, PHP, Javascript, Typescript, Java, C#, Python, Flutter and Dart.<br>⚡ Fun fact : I can code all day long.
 
 ## My committters.top rank 👇
-[![committers.top badge](https://user-badge.committers.top/burundi_private/EdgarEldy.svg)](https://user-badge.committers.top/burundi_private/EdgarEldy)
+[![committers.top badge](https://user-badge.committers.top/mauritius_private/EdgarEldy.svg)](https://user-badge.committers.top/burundi_private/EdgarEldy)
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/EdgarEldy) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/edgareldy) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/edgareldy) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/7906962) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/EdgarEldy) 

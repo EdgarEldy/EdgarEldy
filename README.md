@@ -2,7 +2,7 @@
 🔭 Currently based in Mauritius <img src='img/MU@2x.png?raw=true' width='21' height='15'> <br>
 🚀 Full-Stack Engineer specializing in **Java | Spring Boot** & **Angular** (frontend).<br>
 👯 I'm looking to collaborate on my tutorials.<br>
-🤝 I'm looking for help with : https://buymeacoffee.com/edgareldy.<br>
+🤝 I'm looking for help with : https://patreon.com/edgareldy.<br>
 🌱 Currently exploring **Spring AI** (LLMs & RAG with Spring Boot) and **Event-Driven Architecture** with Kafka & Spring Cloud Stream.<br>
 💬 Ask me about **Java**, **Spring Boot**, **Angular**, **REST APIs**, **Microservices**, **TypeScript**.<br>
 ⚡ Fun fact : I can code all day long.
@@ -15,7 +15,7 @@
 
 - 🍃 Spring Boot tutorials | [open an issue](https://github.com/EdgarEldy/EdgarEldy/issues) to suggest a topic
 - 🅰️ Angular tutorials | [open an issue](https://github.com/EdgarEldy/EdgarEldy/issues) to suggest a topic
-- ☕ [Support my work](https://buymeacoffee.com/edgareldy)
+- 🙏 [Support my work](https://patreon.com/edgareldy)
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/EdgarEldy) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/edgareldy) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/edgareldy) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/7906962) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/EdgarEldy) 
@@ -75,7 +75,7 @@
 [![](https://visitcount.itsvg.in/api?id=EdgarEldy&icon=0&color=0)](https://visitcount.itsvg.in)
 
   ## 💰 You can help me by Donating
-  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/edgareldy) [![Patreon](https://img.shields.io/badge/Patreon-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://patreon.com/edgareldy) 
+  [![Patreon](https://img.shields.io/badge/Patreon-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://patreon.com/edgareldy)
 
   
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->

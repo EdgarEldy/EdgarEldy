@@ -9,8 +9,26 @@
 ## 📚 Featured Tutorials
 > Focused on **Java Spring Boot** & **Angular** | browse and suggest topics!
 
-- 🍃 Spring Boot tutorials | [open an issue](https://github.com/EdgarEldy/EdgarEldy/issues) to suggest a topic
-- 🅰️ Angular tutorials | [open an issue](https://github.com/EdgarEldy/EdgarEldy/issues) to suggest a topic
+**🍃 Spring Boot & Java**
+- [Spring Boot REST API](https://github.com/EdgarEldy/spring-boot-tutorial) — CRUD API with JPA/Hibernate, Flyway, MapStruct, JWT auth, RBAC, Spring AOP, caching, Swagger & CI
+- [Spring Security](https://github.com/EdgarEldy/spring-security-tutorial) — JWT auth, RBAC, token blacklisting, account activation, password reset
+- [Spring Kafka](https://github.com/EdgarEldy/spring-kafka-tutorial) — event-driven messaging, consumer groups, retry & dead-letter topics
+- [Spring WebFlux](https://github.com/EdgarEldy/spring-webflux-tutorial) — reactive REST API with R2DBC, Mono/Flux, SSE
+- [Spring Microservices](https://github.com/EdgarEldy/spring-microservices-tutorial) — API Gateway, Eureka, Config Server, Kafka events, distributed tracing
+- [Spring Batch](https://github.com/EdgarEldy/spring-batch-tutorial) — chunk-oriented steps, partitioned parallel processing, job scheduling
+- [Spring GraphQL](https://github.com/EdgarEldy/spring-graphql-tutorial) — schema-first API, DataLoader batching, WebSocket subscriptions
+- [Spring Hexagonal/DDD](https://github.com/EdgarEldy/spring-hexagonal-ddd-tutorial) — ports & adapters, aggregates, domain events, ArchUnit tests
+- [Spring Integration](https://github.com/EdgarEldy/spring-integration-tutorial) — EIP patterns, message channels, routing & transformers
+- [Spring Modulith](https://github.com/EdgarEldy/spring-modulith-tutorial) — modular monolith, enforced module boundaries, durable events
+- [Spring JDBC](https://github.com/EdgarEldy/spring-jdbc-tutorial) — JdbcTemplate REST API, no stereotype annotations, multi-module Maven
+- [Spring MVC](https://github.com/EdgarEldy/spring-mvc-tutorial) — Maven, MySQL, Hibernate ORM, Thymeleaf
+- [Spring Framework (no Boot)](https://github.com/EdgarEldy/spring-tutorial) — IoC container, bean lifecycle, AOP, SpEL, i18n
+
+**🅰️ Angular**
+- [Angular Fundamentals](https://github.com/EdgarEldy/angular-tutorial) — HttpClient, RxJS, Angular Material, Signals, Reactive Forms, JWT auth, RBAC
+- [Angular GraphQL](https://github.com/EdgarEldy/angular-graphql-tutorial) — Apollo Angular queries, mutations, WebSocket subscriptions, JWT auth
+
+- 💡 [Open an issue](https://github.com/EdgarEldy/EdgarEldy/issues) to suggest another topic
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/EdgarEldy) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/edgareldy) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/edgareldy) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/7906962) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/EdgarEldy) 

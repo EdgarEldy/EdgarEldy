@@ -2,7 +2,6 @@
 🔭 Currently based in Mauritius <img src='img/MU@2x.png?raw=true' width='21' height='15'> <br>
 🚀 Full-Stack Engineer specializing in **Java | Spring Boot** & **Angular** (frontend).<br>
 👯 I'm looking to collaborate on my tutorials.<br>
-🤝 I'm looking for help with : https://patreon.com/edgareldy.<br>
 🌱 Currently exploring **Spring AI** (LLMs & RAG with Spring Boot) and **Event-Driven Architecture** with Kafka & Spring Cloud Stream.<br>
 💬 Ask me about **Java**, **Spring Boot**, **Angular**, **REST APIs**, **Microservices**, **TypeScript**.<br>
 ⚡ Fun fact : I can code all day long.
@@ -12,12 +11,14 @@
 
 - 🍃 Spring Boot tutorials | [open an issue](https://github.com/EdgarEldy/EdgarEldy/issues) to suggest a topic
 - 🅰️ Angular tutorials | [open an issue](https://github.com/EdgarEldy/EdgarEldy/issues) to suggest a topic
-- 🙏 [Support my work](https://patreon.com/edgareldy)
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/EdgarEldy) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/edgareldy) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/edgareldy) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/7906962) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/EdgarEldy) 
 
-# 💻 Tech Stack:
+## 💻 Tech Stack:
+
+<details>
+<summary>Click to expand</summary>
 
 ### 🍃 Backend | Java & Spring Ecosystem
 
@@ -54,7 +55,9 @@
 ### 🌐 Other Languages & Frameworks
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
 
-# 📊 GitHub Stats:
+</details>
+
+## 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=EdgarEldy&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=EdgarEldy&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=EdgarEldy&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)

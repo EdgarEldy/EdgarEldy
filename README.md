@@ -7,8 +7,6 @@
 💬 Ask me about **Java**, **Spring Boot**, **Angular**, **REST APIs**, **Microservices**, **TypeScript**.<br>
 ⚡ Fun fact : I can code all day long.
 
-## My committters.top rank 👇
-
 ## 📚 Featured Tutorials
 > Focused on **Java Spring Boot** & **Angular** | browse and suggest topics!
 

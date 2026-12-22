@@ -8,7 +8,6 @@
 ⚡ Fun fact : I can code all day long.
 
 ## My committters.top rank 👇
-[![committers.top badge](https://user-badge.committers.top/mauritius_private/EdgarEldy.svg)](https://user-badge.committers.top/mauritius_private/EdgarEldy)
 
 ## 📚 Featured Tutorials
 > Focused on **Java Spring Boot** & **Angular** | browse and suggest topics!
